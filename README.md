@@ -2,7 +2,19 @@
 
 Tema independente para o T3 Code no desktop e na web, com variantes clara e escura no mesmo arquivo.
 
-As mensagens têm a borda esquerda reta, azul para quem escreve e dourada para o assistente. A barra lateral destaca a conversa ativa, e o fundo pontilhado é discreto. A caixa de entrada ganha um contorno azul ao receber foco. Blocos de código têm cabeçalhos separados, e as cores dos subagentes indicam o andamento de cada tarefa.
+As mensagens têm a borda esquerda reta, azul para quem escreve e dourada para o assistente. A barra lateral destaca a conversa ativa, e o fundo pontilhado é discreto. A caixa de entrada ganha um contorno azul ao receber foco. Blocos de código têm cabeçalhos separados.
+
+Subagentes em execução se destacam dos que já terminaram no chat, na faixa acima da caixa de entrada, no painel Subagents e na contagem da barra lateral:
+
+| Estado | Aparência |
+|---|---|
+| Executando | Fundo e barra ciano; no chat, também uma etiqueta com o estado |
+| Precisa de você | Fundo e barra dourados |
+| Na fila | Dourado bem fraco |
+| Falhou | Fundo e barra vermelhos |
+| Concluído | Sem fundo, só um traço verde fino |
+
+O T3 Code não oferece seletores estáveis para subagentes, então uma atualização do app pode exigir ajustes nessa parte. Feito para a versão 0.1.17-nightly.20261217.6360.
 
 ## Instalação
 
