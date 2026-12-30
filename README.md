@@ -2,6 +2,10 @@
 
 Tema independente para o T3 Code no desktop e na web, com variantes clara e escura no mesmo arquivo.
 
+![Omarchy One Dark no T3 Code, aparência escura](screenshots/dark.png)
+
+![Omarchy One Dark no T3 Code, aparência clara](screenshots/light.png)
+
 As mensagens têm a borda esquerda reta, azul para quem escreve e dourada para o assistente, com a cor desvanecendo do topo até o fim da mensagem. A barra lateral destaca a conversa ativa, e o fundo pontilhado é discreto. A caixa de entrada ganha um contorno azul ao receber foco. Blocos de código têm cabeçalhos separados.
 
 Subagentes em execução se destacam dos que já terminaram no chat, na faixa acima da caixa de entrada, no painel Subagents e na contagem da barra lateral:
