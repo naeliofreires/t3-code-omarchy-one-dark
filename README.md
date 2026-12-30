@@ -18,6 +18,12 @@ Subagentes em execução se destacam dos que já terminaram no chat, na faixa ac
 | Falhou | Fundo e barra vermelhos |
 | Concluído | Sem fundo, só um traço verde fino |
 
+Três subagentes em execução e um concluído, nas aparências escura e clara:
+
+![Subagentes em execução e concluídos, aparência escura](screenshots/subagents-dark.png)
+
+![Subagentes em execução e concluídos, aparência clara](screenshots/subagents-light.png)
+
 O T3 Code não oferece seletores estáveis para subagentes, então uma atualização do app pode exigir ajustes nessa parte. Feito para a versão 0.1.17-nightly.20261217.6360.
 
 ## Instalação
